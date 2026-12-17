@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tharun Krishnakumar</title>
+  <meta name="description" content="Tharun Krishnakumar: data consultant with an MSc in Data Science and AI from King's College London. Builds AI and data tools, including triage, an open-source auditor for Claude API spend.">
+  <meta name="author" content="Tharun Krishnakumar">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tharun Krishnakumar">
+  <meta property="og:description" content="Data consultant. Builds AI and data tools, including triage, an open-source auditor for Claude API spend.">
+  <meta property="og:url" content="https://tharunkrsh.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="color-scheme" content="dark light">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d1117'/%3E%3Ctext x='16' y='22' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='%234493f8'%3ETK%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="name" href="#top">Tharun Krishnakumar</a>
+      <nav aria-label="Sections">
+        <ul>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#writing">Writing</a></li>
+          <li><a href="#cv">CV</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <section id="top" class="hero" aria-labelledby="about-title">
+      <h1 id="about-title">Tharun Krishnakumar</h1>
+      <p class="lede">I build AI and data tools.</p>
+      <p>Data consultant at Rockborne. MSc Data Science and AI from King's College London (Distinction) and a BSc in Physics from the University of Southampton (First).</p>
+    </section>
+
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+
+      <article class="card card-featured">
+        <div class="card-head">
+          <h3><a href="https://github.com/tharunkrsh/triage">triage</a></h3>
+          <span class="tag">Open source CLI</span>
+        </div>
+        <p class="card-lede">Finds where Claude API spend is leaking, then tests whether a cheaper model can do the job, using the logs you already have.</p>
+        <p><code>triage audit</code> reads usage logs, Anthropic Console exports or Claude Code session logs and flags waste such as repeated prompts sent uncached, requests over a long-context price cliff and oversized <code>max_tokens</code>, offline and without prompt text. <code>triage simulate</code> replays logged requests against other Claude models, grades the answers and compares cost with pass rate, reported with a 95% confidence interval and sample size.</p>
+        <ul class="facts" aria-label="Details">
+          <li>Python</li>
+          <li>DuckDB SQL</li>
+          <li>No proxy or hosted service</li>
+        </ul>
+        <p class="links"><a class="button" href="https://github.com/tharunkrsh/triage">View on GitHub</a></p>
+      </article>
+
+      <div class="grid">
+        <article class="card">
+          <div class="card-head">
+            <h3><a href="https://github.com/tharunkrsh/velox">VELOX</a></h3>
+            <span class="tag">Simulator</span>
+          </div>
+          <p class="card-lede">Prop-firm challenge survival and position-sizing simulator.</p>
+          <p>Takes a trader's own trade log and runs Monte Carlo simulations against a firm's rules (FTMO and Topstep presets) to estimate the chance of passing, the most likely way of failing, and the size multiplier with the best expected value. Results come with 95% intervals and an offline HTML tearsheet.</p>
+          <p class="links"><a href="https://github.com/tharunkrsh/velox">github.com/tharunkrsh/velox</a></p>
+        </article>
+        <!--
+          ZScreen is left off until its repository has a README and code
+          (https://github.com/tharunkrsh/ZScreen is empty). Card to restore:
+          <article class="card">
+            <div class="card-head">
+              <h3><a href="https://github.com/tharunkrsh/ZScreen">ZScreen</a></h3>
+              <span class="tag">Screener</span>
+            </div>
+            <p class="card-lede">Altman Z-score screener built from SEC filings, with split-adjusted historic prices.</p>
+            <p class="links"><a href="https://github.com/tharunkrsh/ZScreen">github.com/tharunkrsh/ZScreen</a></p>
+          </article>
+        -->
+      </div>
+    </section>
+
+    <section id="writing" aria-labelledby="writing-title">
+      <h2 id="writing-title">Writing</h2>
+      <article class="card card-muted">
+        <div class="card-head">
+          <h3>Findings: can Haiku replace Opus?</h3>
+          <span class="tag tag-soon">Coming soon</span>
+        </div>
+        <p>A write-up of results from replaying real workloads on cheaper Claude models with triage.</p>
+      </article>
+    </section>
+
+    <section id="cv" aria-labelledby="cv-title">
+      <h2 id="cv-title">CV</h2>
+      <!-- Owner: add cv.pdf to the root of this folder (next to index.html). -->
+      <p><a class="button" href="cv.pdf">Download CV (PDF)</a></p>
+    </section>
+
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Contact</h2>
+      <ul class="contact">
+        <li><a href="https://github.com/tharunkrsh">GitHub <span class="muted">github.com/tharunkrsh</span></a></li>
+        <li><a href="https://www.linkedin.com/in/tharun-krishnakumar">LinkedIn <span class="muted">linkedin.com/in/tharun-krishnakumar</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="wrap">
+    <p class="site-footer">Tharun Krishnakumar</p>
+  </footer>
+</body>
+</html>
