@@ -5,8 +5,9 @@ no JavaScript, no trackers.
 
 | File | What it is |
 |---|---|
-| `index.html` | The whole site: About, Projects, Writing, CV, Contact |
-| `style.css` | All styles (dark by default, light when the browser prefers it) |
+| `index.html` | The whole site: statement, triage result plot, Projects, Contact (CV section commented out) |
+| `style.css` | All styles (light by default, dark when the browser prefers it) |
+| `fonts/` | Geist variable font (self-hosted, Latin subset) and its licence note |
 | `404.html` | Page GitHub Pages shows for unknown addresses |
 | `cv.pdf` | Your CV. Not included yet: add it yourself (see below) |
 
@@ -20,8 +21,7 @@ Double-click `index.html`, or open it in any browser. Nothing needs installing.
 2. Put it in this folder, next to `index.html`.
 3. Commit it: `git add cv.pdf` then `git commit -m "Add CV"`.
 
-The "Download CV" button already links to `cv.pdf`. Until the file exists, the button leads to
-the 404 page. Remove any phone number or home address from the PDF first: the file is public.
+The CV section is commented out in `index.html`; uncomment it once `cv.pdf` is in place. Remove any phone number or home address from the PDF first: the file is public.
 
 ## Publish on GitHub Pages
 
@@ -44,5 +44,5 @@ To update later: edit the files, commit, `git push`. Pages redeploys on its own.
 ## Notes
 
 - ZScreen is commented out in `index.html` because its repository is empty. Uncomment that
-  card once the repo has a README.
+  entry once the repo has a README.
 - `preview.png` is a local layout screenshot. It is in `.gitignore`, so it never gets published.

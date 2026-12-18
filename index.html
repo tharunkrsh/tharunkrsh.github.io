@@ -4,113 +4,219 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Tharun Krishnakumar</title>
-  <meta name="description" content="Tharun Krishnakumar: MSc Data Science and AI (King's College London), formerly a data consultant at Rockborne. Builds AI and data tools, including triage, an open-source auditor for Claude API spend.">
+  <meta name="description" content="Tharun Krishnakumar. Founder of triage and 8fold. Physics graduate with an MSc in AI from King's College London.">
   <meta name="author" content="Tharun Krishnakumar">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Tharun Krishnakumar">
-  <meta property="og:description" content="MSc Data Science and AI, King's College London. Builds AI and data tools, including triage, an open-source auditor for Claude API spend.">
+  <meta property="og:description" content="Tharun Krishnakumar. Founder of triage and 8fold. Physics graduate with an MSc in AI from King's College London.">
   <meta property="og:url" content="https://tharunkrsh.github.io/">
   <meta name="twitter:card" content="summary">
-  <meta name="color-scheme" content="dark light">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d1117'/%3E%3Ctext x='16' y='22' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='15' font-weight='700' text-anchor='middle' fill='%234493f8'%3ETK%3C/text%3E%3C/svg%3E">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314213D'/%3E%3Ctext x='16' y='22' font-family='Segoe UI,Helvetica,Arial,sans-serif' font-size='15' font-weight='800' text-anchor='middle' fill='%23EEF2F6'%3ETK%3C/text%3E%3Ccircle cx='25' cy='25' r='2.5' fill='%237C95FF'/%3E%3C/svg%3E">
+  <link rel="preload" href="fonts/Geist-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
-  <header class="site-header">
-    <div class="wrap header-inner">
-      <a class="name" href="#top">Tharun Krishnakumar</a>
-      <nav aria-label="Sections">
-        <ul>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#writing">Writing</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </nav>
-    </div>
+  <header class="site-header frame">
+    <a class="site-name" href="#top">Tharun Krishnakumar</a>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
   </header>
 
-  <main id="main" class="wrap">
-    <section id="top" class="hero" aria-labelledby="about-title">
-      <h1 id="about-title">Tharun Krishnakumar</h1>
-      <p class="lede">I build AI and data tools.</p>
-      <p>Previously a data consultant at Rockborne. MSc Data Science and AI from King's College London (Distinction) and a BSc in Physics from the University of Southampton (First).</p>
+  <main id="main" class="frame">
+    <section id="top" class="hero" aria-labelledby="name">
+      <h1 id="name">Tharun Krishnakumar</h1>
+      <p class="statement">
+        <span>Founder @ <a href="https://github.com/tharunkrsh/triage">triage</a> and <a href="https://www.8foldclips.com">8fold</a>.</span>
+        <span>Physics Grad.</span>
+        <span>Masters in AI @ KCL.</span>
+        <span>Ex-Strategic Consultant.</span>
+      </p>
     </section>
 
-    <section id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">Projects</h2>
+    <section class="result" aria-labelledby="result-title">
+      <h2 id="result-title">Can a cheaper model answer support tickets?</h2>
+      <p class="legend">Answer quality against Opus 5.5's own answers. The dot is the measured rate, the line its 95% range.</p>
 
-      <article class="card card-featured">
-        <div class="card-head">
-          <h3><a href="https://github.com/tharunkrsh/triage">triage</a></h3>
-          <span class="tag">Open source CLI</span>
-        </div>
-        <p class="card-lede">Finds where Claude API spend is leaking, then tests whether a cheaper model can do the job, using the logs you already have.</p>
-        <p><code>triage audit</code> reads usage logs, Anthropic Console exports or Claude Code session logs and flags waste such as repeated prompts sent uncached, requests over a long-context price cliff and oversized <code>max_tokens</code>, offline and without prompt text. <code>triage simulate</code> replays logged requests against other Claude models, grades the answers and compares cost with pass rate, reported with a 95% confidence interval and sample size.</p>
-        <ul class="facts" aria-label="Details">
-          <li>Python</li>
-          <li>DuckDB SQL</li>
-          <li>No proxy or hosted service</li>
-        </ul>
-        <p class="links"><a class="button" href="https://github.com/tharunkrsh/triage">View on GitHub</a></p>
-      </article>
-
-      <div class="grid">
-        <article class="card">
-          <div class="card-head">
-            <h3><a href="https://github.com/tharunkrsh/velox">VELOX</a></h3>
-            <span class="tag">Simulator</span>
+      <figure class="plot-figure">
+        <div class="plot" aria-hidden="true">
+          <!-- x position = (quality - 50) x 2, as a percentage of the track -->
+          <div class="axis-track">
+            <svg class="track" focusable="false">
+              <text x="0%" y="70%">50%</text>
+              <text x="20%" y="70%">60%</text>
+              <text x="40%" y="70%">70%</text>
+              <text x="60%" y="70%">80%</text>
+              <text class="bar-text" x="80%" y="70%">90%</text>
+              <text x="100%" y="70%">100%</text>
+            </svg>
           </div>
-          <p class="card-lede">Prop-firm challenge survival and position-sizing simulator.</p>
-          <p>Takes a trader's own trade log and runs Monte Carlo simulations against a firm's rules (FTMO and Topstep presets) to estimate the chance of passing, the most likely way of failing, and the size multiplier with the best expected value. Results come with 95% intervals and an offline HTML tearsheet.</p>
-          <p class="links"><a href="https://github.com/tharunkrsh/velox">github.com/tharunkrsh/velox</a></p>
-        </article>
+          <div class="axis-cost">Cost per 1,000 requests</div>
+
+          <div class="row" style="--i: 0">
+            <div class="label">
+              <span class="label-name">Always Opus 5.5</span>
+              <span class="label-sub">Reference, 100%</span>
+            </div>
+            <div class="cost"><span class="money">$16.33</span><span class="per"> per 1,000 requests</span></div>
+            <div class="cell-track">
+              <svg class="track" focusable="false">
+                <g class="grid"><line x1="0%" x2="0%" y1="0" y2="100%"/><line x1="20%" x2="20%" y1="0" y2="100%"/><line x1="40%" x2="40%" y1="0" y2="100%"/><line x1="60%" x2="60%" y1="0" y2="100%"/><line x1="100%" x2="100%" y1="0" y2="100%"/></g>
+                <line class="bar" x1="80%" x2="80%" y1="0" y2="100%"/>
+                <circle class="dot ref" cx="100%" cy="50%" r="6.5"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="row" style="--i: 1">
+            <div class="label">
+              <span class="label-name">triage's router</span>
+              <span class="label-sub">32% of tickets to Haiku 5.5</span>
+              <span class="label-sub num">90.7% (86.8–93.5)</span>
+            </div>
+            <div class="cost"><span class="money">$11.50</span><span class="per"> per 1,000 requests</span><span class="saves">saves 30%</span></div>
+            <div class="cell-track">
+              <svg class="track" focusable="false">
+                <g class="grid"><line x1="0%" x2="0%" y1="0" y2="100%"/><line x1="20%" x2="20%" y1="0" y2="100%"/><line x1="40%" x2="40%" y1="0" y2="100%"/><line x1="60%" x2="60%" y1="0" y2="100%"/><line x1="100%" x2="100%" y1="0" y2="100%"/></g>
+                <line class="bar" x1="80%" x2="80%" y1="0" y2="100%"/>
+                <line class="whisker lo" x1="73.6%" x2="81.4%" y1="50%" y2="50%"/>
+                <line class="whisker hi" x1="81.4%" x2="87%" y1="50%" y2="50%"/>
+                <rect class="cap" x="73.6%" y="50%" width="2" height="14" transform="translate(-1 -7)"/>
+                <rect class="cap" x="87%" y="50%" width="2" height="14" transform="translate(-1 -7)"/>
+                <circle class="dot" cx="81.4%" cy="50%" r="6.5"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="row" style="--i: 2">
+            <div class="label">
+              <span class="label-name">Everything to Sonnet 5.5</span>
+              <span class="label-sub num">64.7% (59.1–69.9)</span>
+            </div>
+            <div class="cost"><span class="money">$7.35</span><span class="per"> per 1,000 requests</span></div>
+            <div class="cell-track">
+              <svg class="track" focusable="false">
+                <g class="grid"><line x1="0%" x2="0%" y1="0" y2="100%"/><line x1="20%" x2="20%" y1="0" y2="100%"/><line x1="40%" x2="40%" y1="0" y2="100%"/><line x1="60%" x2="60%" y1="0" y2="100%"/><line x1="100%" x2="100%" y1="0" y2="100%"/></g>
+                <line class="bar" x1="80%" x2="80%" y1="0" y2="100%"/>
+                <line class="whisker lo" x1="18.2%" x2="29.4%" y1="50%" y2="50%"/>
+                <line class="whisker hi" x1="29.4%" x2="39.8%" y1="50%" y2="50%"/>
+                <rect class="cap" x="18.2%" y="50%" width="2" height="14" transform="translate(-1 -7)"/>
+                <rect class="cap" x="39.8%" y="50%" width="2" height="14" transform="translate(-1 -7)"/>
+                <circle class="dot" cx="29.4%" cy="50%" r="6.5"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="row" style="--i: 3">
+            <div class="label">
+              <span class="label-name">Everything to Haiku 5.5</span>
+              <span class="label-sub num">60.7% (55.0–66.0)</span>
+            </div>
+            <div class="cost"><span class="money">$0.45</span><span class="per"> per 1,000 requests</span></div>
+            <div class="cell-track">
+              <svg class="track" focusable="false">
+                <g class="grid"><line x1="0%" x2="0%" y1="0" y2="100%"/><line x1="20%" x2="20%" y1="0" y2="100%"/><line x1="40%" x2="40%" y1="0" y2="100%"/><line x1="60%" x2="60%" y1="0" y2="100%"/><line x1="100%" x2="100%" y1="0" y2="100%"/></g>
+                <line class="bar" x1="80%" x2="80%" y1="0" y2="100%"/>
+                <line class="whisker lo" x1="10%" x2="21.4%" y1="50%" y2="50%"/>
+                <line class="whisker hi" x1="21.4%" x2="32%" y1="50%" y2="50%"/>
+                <rect class="cap" x="10%" y="50%" width="2" height="14" transform="translate(-1 -7)"/>
+                <rect class="cap" x="32%" y="50%" width="2" height="14" transform="translate(-1 -7)"/>
+                <circle class="dot" cx="21.4%" cy="50%" r="6.5"/>
+              </svg>
+            </div>
+          </div>
+
+          <div class="foot-track">
+            <svg class="track" focusable="false">
+              <line class="bar" x1="80%" x2="80%" y1="0" y2="35%" style="--i: 4"/>
+              <text class="bar-text" x="80%" y="85%">the pass bar</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="visually-hidden">
+        <table>
+          <caption>Answer quality against Opus 5.5's answers, with 95% ranges, and cost per 1,000 requests. The pass bar is 90%.</caption>
+          <thead>
+            <tr><th scope="col">Setup</th><th scope="col">Quality</th><th scope="col">95% range</th><th scope="col">Cost per 1,000 requests</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Always Opus 5.5</th><td>100% (reference)</td><td>none</td><td>$16.33</td></tr>
+            <tr><th scope="row">triage's router, 32% of tickets to Haiku 5.5</th><td>90.7%</td><td>86.8% to 93.5%</td><td>$11.50, saves 30%</td></tr>
+            <tr><th scope="row">Everything to Sonnet 5.5</th><td>64.7%</td><td>59.1% to 69.9%</td><td>$7.35</td></tr>
+            <tr><th scope="row">Everything to Haiku 5.5</th><td>60.7%</td><td>55.0% to 66.0%</td><td>$0.45</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <figcaption>From triage's public demo workload: 300 synthetic tickets, graded against Opus 5.5's own answers. The router's range dips below the 90% bar, and the report says so.</figcaption>
+      </figure>
+
+      <p class="result-action"><a class="button" href="https://github.com/tharunkrsh/triage">View triage on GitHub</a></p>
+    </section>
+
+    <section id="projects" class="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">Projects</h2>
+      <ul class="project-list">
+        <li class="project">
+          <h3>triage</h3>
+          <div class="project-body">
+            <p>Open-source CLI that finds where Claude API spend is leaking, then tests whether a cheaper model can do the job, using the logs you already have.</p>
+            <p class="facts">Python, DuckDB SQL, runs offline, no proxy or hosted service.</p>
+            <p><a href="https://github.com/tharunkrsh/triage">github.com/tharunkrsh/triage</a></p>
+          </div>
+        </li>
+        <li class="project">
+          <h3>8fold</h3>
+          <div class="project-body">
+            <p>A clipping service for podcasters. I built the pipeline behind it: transcription, clip picking, rendering and a review page.</p>
+            <p><a href="https://www.8foldclips.com">8foldclips.com</a></p>
+          </div>
+        </li>
+        <li class="project">
+          <h3>VELOX</h3>
+          <div class="project-body">
+            <p>Monte Carlo simulator for prop-firm trading challenges. Takes a trader's own trade log and estimates the chance of passing, the most likely way of failing and the position size with the best expected value, with 95% intervals.</p>
+            <p><a href="https://github.com/tharunkrsh/velox">github.com/tharunkrsh/velox</a></p>
+          </div>
+        </li>
         <!--
           ZScreen is left off until its repository has a README and code
-          (https://github.com/tharunkrsh/ZScreen is empty). Card to restore:
-          <article class="card">
-            <div class="card-head">
-              <h3><a href="https://github.com/tharunkrsh/ZScreen">ZScreen</a></h3>
-              <span class="tag">Screener</span>
+          (https://github.com/tharunkrsh/ZScreen is empty). Entry to restore:
+          <li class="project">
+            <h3>ZScreen</h3>
+            <div class="project-body">
+              <p>Altman Z-score screener built from SEC filings, with split-adjusted historic prices.</p>
+              <p><a href="https://github.com/tharunkrsh/ZScreen">github.com/tharunkrsh/ZScreen</a></p>
             </div>
-            <p class="card-lede">Altman Z-score screener built from SEC filings, with split-adjusted historic prices.</p>
-            <p class="links"><a href="https://github.com/tharunkrsh/ZScreen">github.com/tharunkrsh/ZScreen</a></p>
-          </article>
+          </li>
         -->
-      </div>
+      </ul>
     </section>
 
-    <section id="writing" aria-labelledby="writing-title">
-      <h2 id="writing-title">Writing</h2>
-      <article class="card card-muted">
-        <div class="card-head">
-          <h3>Findings: can Haiku replace Opus?</h3>
-          <span class="tag tag-soon">Coming soon</span>
-        </div>
-        <p>A write-up of results from replaying real workloads on cheaper Claude models with triage.</p>
-      </article>
-    </section>
-
-    <!-- CV section hidden until cv.pdf is added (remove phone/address first), then restore this and the nav link:
-    <section id="cv" aria-labelledby="cv-title">
+    <!-- CV section hidden until cv.pdf is added (remove phone/address first), then restore this and a nav link:
+    <section id="cv" class="cv" aria-labelledby="cv-title">
       <h2 id="cv-title">CV</h2>
-       Owner: add cv.pdf to the root of this folder (next to index.html). 
       <p><a class="button" href="cv.pdf">Download CV (PDF)</a></p>
     </section>
-
     -->
 
-    <section id="contact" aria-labelledby="contact-title">
+    <section id="contact" class="contact" aria-labelledby="contact-title">
       <h2 id="contact-title">Contact</h2>
-      <ul class="contact">
-        <li><a href="https://github.com/tharunkrsh">GitHub <span class="muted">github.com/tharunkrsh</span></a></li>
-        <li><a href="https://www.linkedin.com/in/tharun-krishnakumar">LinkedIn <span class="muted">linkedin.com/in/tharun-krishnakumar</span></a></li>
+      <ul>
+        <li><a href="https://github.com/tharunkrsh">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/tharun-krishnakumar">LinkedIn</a></li>
       </ul>
     </section>
   </main>
 
-  <footer class="wrap">
-    <p class="site-footer">Tharun Krishnakumar</p>
+  <footer class="site-footer frame">
+    <p>Tharun Krishnakumar</p>
   </footer>
 </body>
 </html>
