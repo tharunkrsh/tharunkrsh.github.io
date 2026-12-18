@@ -5,11 +5,13 @@ no JavaScript, no trackers.
 
 | File | What it is |
 |---|---|
-| `index.html` | The whole site: statement, triage result plot, Projects, Contact (CV section commented out) |
-| `style.css` | All styles (light by default, dark when the browser prefers it) |
-| `fonts/` | Geist variable font (self-hosted, Latin subset) and its licence note |
+| `index.html` | The whole site: intro, triage demo, timeline, pastimes (piano, gym or git, travelling) |
+| `site.css` | All styles |
+| `js/` | `globe.js` (trip globe), `postcards.js` (trip photos on the globe), `scratch-map.js` (world map), `gym-git.js` (quiz), `motion.js` (scroll reveals), `clip-demo.js` (clip-style phone) |
+| `img/`, `media/` | Photos, triage report picture, triage demo video + poster (replace `media/triage-demo.mp4` with the voiced version when it exists) |
+| `fonts/`, `vendor/` | Self-hosted fonts (OFL) and d3-geo / topojson / Natural Earth map data (ISC / public domain) |
 | `404.html` | Page GitHub Pages shows for unknown addresses |
-| `cv.pdf` | Your CV. Not included yet: add it yourself (see below) |
+| `mockups/` | Local working copy and build scripts (git-ignored, never published) |
 
 ## Preview locally
 
