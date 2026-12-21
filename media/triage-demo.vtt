@@ -1,0 +1,166 @@
+WEBVTT
+
+00:00:04.070 --> 00:00:07.161
+Where do modern-day startups leak the most spend?
+
+00:00:07.568 --> 00:00:09.845
+I connected with founders across the UK,
+
+00:00:09.944 --> 00:00:11.935
+asking them about their pain points.
+
+00:00:12.210 --> 00:00:15.081
+Their common answer, API spend.
+
+00:00:16.082 --> 00:00:18.183
+I set my focus to the Claude API.
+
+00:00:20.042 --> 00:00:22.715
+Here are token prices for different Claude models.
+
+00:00:23.430 --> 00:00:27.027
+A 20x increase in spend just from Haiku to Sonnet.
+
+00:00:27.478 --> 00:00:29.524
+This is one of the premises triage is
+
+00:00:29.524 --> 00:00:30.514
+built on.
+
+00:00:30.602 --> 00:00:32.736
+How much can you save by downgrading
+
+00:00:32.736 --> 00:00:34.529
+models and caching prompts?
+
+00:00:35.068 --> 00:00:37.070
+Two commands running on your usage logs.
+
+00:00:37.070 --> 00:00:39.666
+Audit finds the leaks, simulate tests
+
+00:00:39.666 --> 00:00:40.777
+cheaper models.
+
+00:00:41.360 --> 00:00:43.626
+To test these out, we use two real applications
+
+00:00:43.626 --> 00:00:45.551
+that call the Claude API.
+
+00:00:46.178 --> 00:00:49.060
+Support ticket routing on Opus and invoice
+
+00:00:49.060 --> 00:00:51.403
+extraction using Sonnet.
+
+00:00:52.008 --> 00:00:54.329
+Let's see the audit in action.
+
+00:00:54.736 --> 00:00:56.865
+Triage runs in your terminal, producing an
+
+00:00:56.865 --> 00:00:58.201
+in-depth report.
+
+00:01:00.962 --> 00:01:03.305
+The summary section shows our spend.
+
+00:01:04.306 --> 00:01:06.235
+Looking at top actions, we can see we've
+
+00:01:06.235 --> 00:01:08.189
+spent $4.90 on ticket routing.
+
+00:01:08.508 --> 00:01:12.083
+Turn on prompt caching that drops by 60%.
+
+00:01:18.056 --> 00:01:20.366
+I've turned on prompt caching now, let's
+
+00:01:20.366 --> 00:01:21.499
+retry the audit.
+
+00:01:23.292 --> 00:01:25.877
+The spend has dropped to $1.85 now.
+
+00:01:25.976 --> 00:01:28.011
+Same model, same prompt.
+
+00:01:28.462 --> 00:01:31.311
+62% cheaper with just one step.
+
+00:01:32.444 --> 00:01:34.523
+Let's dive into simulate now.
+
+00:01:34.798 --> 00:01:37.229
+It checks whether you can safely downgrade models.
+
+00:01:37.878 --> 00:01:39.506
+On this run, we're downgrading the invoice
+
+00:01:39.506 --> 00:01:41.497
+extraction task to Haiku.
+
+00:01:42.542 --> 00:01:45.413
+The result? A cheaper model can take over.
+
+00:01:45.578 --> 00:01:48.020
+Haiku has cleared the 90% pass rate,
+
+00:01:48.020 --> 00:01:50.715
+with 91% of answers matching Sonnet.
+
+00:01:50.924 --> 00:01:53.627
+We can safely downgrade to Haiku, cutting
+
+00:01:53.627 --> 00:01:54.829
+93% spend.
+
+00:01:55.632 --> 00:01:57.756
+The what-to-do next section helps you take
+
+00:01:57.756 --> 00:01:59.141
+action instantly.
+
+00:01:59.438 --> 00:02:02.067
+Step-by-step instructions to cut spend.
+
+00:02:02.100 --> 00:02:04.366
+Change one line of code, or let a gateway
+
+00:02:04.366 --> 00:02:07.061
+like OpenRouter choose the model for each feature.
+
+00:02:08.216 --> 00:02:09.866
+Click the question mark next to any
+
+00:02:09.866 --> 00:02:12.517
+subheading for help reading the section underneath.
+
+00:02:19.194 --> 00:02:21.372
+Now, let's see simulate work on the ticket
+
+00:02:21.372 --> 00:02:22.549
+routing logs.
+
+00:02:23.132 --> 00:02:25.332
+If you prefer the CLI, you can see all of
+
+00:02:25.332 --> 00:02:27.235
+the results in the terminal itself.
+
+00:02:30.436 --> 00:02:33.396
+Simulate works by using an unbiased LLM to
+
+00:02:33.396 --> 00:02:35.199
+grade each answer.
+
+00:02:35.760 --> 00:02:39.357
+We can still save $240 a month with prompt caching.
+
+00:02:39.500 --> 00:02:41.656
+However, for this task, it's recommended
+
+00:02:41.656 --> 00:02:43.075
+to stay on Opus.

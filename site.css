@@ -256,16 +256,7 @@ a:hover { text-decoration-thickness: 0.15em; }
 /* Pastimes */
 .pastimes { padding-block: clamp(1rem, 3vw, 2rem) clamp(4rem, 9vw, 6.5rem); }
 .pastimes > h2 { font-size: clamp(1.7rem, 3.5vw, 2.8rem); line-height: 1.04; margin-bottom: clamp(1.5rem, 4vw, 3rem); }
-.piano-slot {
-  aspect-ratio: 16 / 9; border-radius: 20px; border: 1px dashed #A9A49A; background-color: #F1EEE7;
-  display: grid; place-content: center; justify-items: center; gap: 0.7rem; color: var(--muted);
-  /* a row of piano keys along the bottom edge */
-  background-image: repeating-linear-gradient(to right, transparent 0 calc(100% / 21 - 1px), var(--line) calc(100% / 21 - 1px) calc(100% / 21));
-  background-size: 100% 22%; background-position: bottom; background-repeat: no-repeat;
-}
-.piano-slot svg { width: 3rem; }
-.piano-slot circle { fill: none; stroke: var(--muted); stroke-width: 2.5; }
-.piano-slot path { fill: var(--muted); }
+.piano-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 20px; background: #131313; }
 
 .trip { margin: 0; scroll-margin-top: 1.5rem; }
 .trip:focus { outline: none; }

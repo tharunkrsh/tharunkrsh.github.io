@@ -8,7 +8,7 @@ no JavaScript, no trackers.
 | `index.html` | The whole site: intro, triage demo, timeline, pastimes (piano, gym or git, travelling) |
 | `site.css` | All styles |
 | `js/` | `globe.js` (trip globe), `postcards.js` (trip photos on the globe), `scratch-map.js` (world map), `gym-git.js` (quiz), `motion.js` (scroll reveals), `clip-demo.js` (clip-style phone) |
-| `img/`, `media/` | Photos, triage report picture, triage demo video + poster (replace `media/triage-demo.mp4` with the voiced version when it exists) |
+| `img/`, `media/` | Photos, triage report picture, triage demo video (voiced, 2:48) + poster + `triage-demo.vtt` captions (off by default, CC button), piano video + poster |
 | `fonts/`, `vendor/` | Self-hosted fonts (OFL) and d3-geo / topojson / Natural Earth map data (ISC / public domain) |
 | `404.html` | Page GitHub Pages shows for unknown addresses |
 | `mockups/` | Local working copy and build scripts (git-ignored, never published) |
