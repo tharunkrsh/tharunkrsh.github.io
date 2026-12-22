@@ -1,7 +1,7 @@
 # tharunkrsh.github.io
 
-Personal site of Tharun Krishnakumar. Plain HTML and one CSS file: no framework, no build step,
-no JavaScript, no trackers.
+Personal site of Tharun Krishnakumar. Plain HTML, one CSS file and a few small scripts in `js/`: no framework, no build step,
+no trackers.
 
 | File | What it is |
 |---|---|
@@ -45,6 +45,4 @@ To update later: edit the files, commit, `git push`. Pages redeploys on its own.
 
 ## Notes
 
-- ZScreen is commented out in `index.html` because its repository is empty. Uncomment that
-  entry once the repo has a README.
 - `preview.png` is a local layout screenshot. It is in `.gitignore`, so it never gets published.
