@@ -16,7 +16,7 @@
   <script>
     document.documentElement.classList.add('js');
   </script>
-  <link rel="stylesheet" href="site.css?v=20261222e">
+  <link rel="stylesheet" href="site.css?v=20261222f">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -78,8 +78,9 @@
       <h2 id="story-title" class="section-title" data-reveal>Timeline</h2>
       <ol class="tl">
         <li class="stop stop-big">
-          <p class="when">2026</p>
+          <p class="when">Sep to Dec 2026</p>
           <div class="what">
+            <h3 class="lead" data-reveal>Three products since September.</h3>
 
             <article class="product" data-reveal>
               <a class="shot" href="https://github.com/tharunkrsh/triage">
@@ -93,13 +94,13 @@
             </article>
 
             <article class="product flip" data-reveal>
-              <div class="shot">
-                <img src="img/london-p2e.webp" width="1113" height="720" loading="lazy" decoding="async" alt="Tableau chart of the house price to earnings ratio, 2002 to 2025: London rises from about 7.5 to a peak near 15 and sits at about 12 in 2025, while the England baseline stays around 7.">
-              </div>
+              <a class="shot" href="https://github.com/tharunkrsh/velox">
+                <img src="img/velox-report.webp" width="1400" height="1068" loading="lazy" decoding="async" alt="VELOX report on a sample trade log for the Topstep 50K Trading Combine: 79.2% pass probability at current size, recommended size 1.95 times, expected value $5,068 per attempt, with a chart of pass probability by position size.">
+              </a>
               <div class="product-text">
-                <h4>London housing affordability</h4>
-                <!-- PROPOSED, needs owner sign-off -->
-                <p>A project undertaken at Rockborne. A Tableau dashboard joining house prices with local earnings across London's 33 boroughs: buying in London now takes about 12 years of income, up from 7.5 in 2002, while England sits near 7. The finding: don't allocate affordable housing by price alone.</p>
+                <h4>VELOX</h4>
+                <p>Struggling to pass a prop-firm challenge? VELOX replays your trades through the firm&rsquo;s rules 10,000 times to show your odds at every size. Demoed at KCL Trading Soc for real Samuel &amp; Co users.</p>
+                <a class="go" href="https://github.com/tharunkrsh/velox">VELOX on GitHub</a>
               </div>
             </article>
 
@@ -145,7 +146,10 @@
 
         <li class="stop" data-reveal>
           <p class="when">Jun to Nov 2026</p>
-          <div class="what"><p><strong>Consultant, Rockborne.</strong></p></div>
+          <div class="what">
+            <p><strong>Consultant, Rockborne.</strong> Built a Tableau dashboard joining London house prices with local earnings: buying a home in London now takes about 12 years of income, up from 7.5 in 2002, while England sits near 7.</p>
+            <figure class="tl-pic"><img src="img/london-p2e.webp" width="1113" height="720" loading="lazy" decoding="async" alt="Tableau chart of the house price to earnings ratio, 2002 to 2025: London rises from about 7.5 to a peak near 15 and sits at about 12 in 2025, while the England baseline stays around 7."></figure>
+          </div>
         </li>
 
         <li class="stop" data-reveal>
@@ -309,7 +313,7 @@
       <h2 id="research-title" class="section-title" data-reveal>Dissertation</h2>
       <div class="pt-text research-text" data-reveal>
         <h3 class="pt-title">Catching money-laundering rings with graph algorithms.</h3>
-        <p>My MSc dissertation at King&rsquo;s College London, supervised by Grigorios Loukides. Laundered money moves in a telltale pattern: in through a few accounts, straight out through others. I tested three graph algorithms that look for that pattern in networks of bank transfers, and measured how much money had to move before each one caught the ring.</p>
+        <p>My MSc dissertation at King&rsquo;s College London. Criminals hide dirty money by passing it through a chain of bank accounts. I compared three ways of spotting those chains, and the best one caught a ring after just &pound;50k had moved: five times sooner than the standard method.</p>
       </div>
       <div class="numbers" data-reveal>
         <h3 class="vh">The dissertation in three numbers</h3>
@@ -318,7 +322,7 @@
           <div><dt>moved before the standard method did</dt><dd>&pound;250k</dd></div>
           <div><dt>sooner</dt><dd>5&times;</dd></div>
         </dl>
-        <p class="tested">On a synthetic benchmark: a 32-account ring hidden among 5,000 accounts and about 40,000 transfers, averaged over three runs.</p>
+        <p class="tested">Supervised by Grigorios Loukides. Tested on a synthetic benchmark: a 32-account ring hidden among 5,000 accounts and about 40,000 transfers, averaged over three runs.</p>
       </div>
     </section>
   </main>

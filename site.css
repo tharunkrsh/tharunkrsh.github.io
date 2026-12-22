@@ -600,3 +600,7 @@ html.js:not(.nav-on) .sections { opacity: 0; transform: translateY(-100%); visib
   html.js .sections { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; }
   html.js .sections::-webkit-scrollbar { display: none; }
 }
+
+/* a small picture inside a Timeline entry (the Rockborne housing dashboard) */
+.tl-pic { margin: 0.9rem 0 0; max-width: 30rem; }
+.tl-pic img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--rule); background: #fff; }
