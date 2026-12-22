@@ -602,5 +602,6 @@ html.js:not(.nav-on) .sections { opacity: 0; transform: translateY(-100%); visib
 }
 
 /* a small picture inside a Timeline entry (the Rockborne housing dashboard) */
-.tl-pic { margin: 0.9rem 0 0; max-width: 30rem; }
+.tl-pic { margin: 0.9rem 0 0; max-width: 40rem; }
+.tl-pic figcaption { margin-top: 0.5rem; color: var(--muted); font-size: 0.95rem; }
 .tl-pic img { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--rule); background: #fff; }
