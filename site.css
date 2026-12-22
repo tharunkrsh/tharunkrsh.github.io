@@ -148,6 +148,10 @@ a:hover { text-decoration-thickness: 0.15em; }
 /* triage: logo, then the demo video, then the three numbers as the punchline */
 .triage-demo { display: flex; flex-direction: column; align-items: center; gap: clamp(1.25rem, 3vw, 2rem); padding-block: clamp(1.5rem, 4vw, 3rem) 0; }
 .triage-mark img { width: auto; height: clamp(3.6rem, 8vw, 6rem); }
+/* visible section headings, same look as Pastimes */
+.section-title { font-size: clamp(1.7rem, 3.5vw, 2.8rem); line-height: 1.04; }
+.triage-demo > .section-title { align-self: stretch; }
+.story > .section-title { margin-bottom: clamp(1.5rem, 4vw, 3rem); }
 .demo { margin: 0; width: 100%; max-width: 60rem; border-radius: 20px; overflow: hidden; background: #131313;
   box-shadow: 0 30px 70px -30px rgba(8, 30, 70, 0.55); }
 .demo video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #131313; }
