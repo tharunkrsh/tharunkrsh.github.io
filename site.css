@@ -583,3 +583,20 @@ html.js:not(.nav-on) .sections { opacity: 0; transform: translateY(-100%); visib
   html.js .sections { padding-inline: 0.5rem; flex-wrap: nowrap; gap: 0.15rem; }
   .sections a { padding: 0.3rem 0.6rem; font-size: 0.9rem; }
 }
+
+/* Dissertation, after Pastimes */
+.research { padding-block: 0 clamp(4rem, 9vw, 6.5rem); }
+.research > .section-title { margin-bottom: clamp(1.5rem, 4vw, 3rem); }
+.research-text > p { max-width: 60ch; }
+#research-title { scroll-margin-top: 4.5rem; }
+@media (min-width: 88rem) { #research-title { scroll-margin-top: 2rem; } }
+
+/* nav labels: the long one fits the sidebar and wide bars; phones get "Work" and can scroll sideways */
+.sections .nav-short { display: none; }
+.sections a { white-space: nowrap; }
+@media (max-width: 40rem) {
+  .sections .nav-long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .sections .nav-short { display: inline; }
+  html.js .sections { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; scrollbar-width: none; }
+  html.js .sections::-webkit-scrollbar { display: none; }
+}

@@ -16,7 +16,7 @@
   <script>
     document.documentElement.classList.add('js');
   </script>
-  <link rel="stylesheet" href="site.css?v=20261222c">
+  <link rel="stylesheet" href="site.css?v=20261222e">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -31,9 +31,10 @@
   </header>
 
   <nav class="sections wrap" aria-label="Sections">
-    <a href="#products-title">Projects and work</a>
+    <a href="#products-title"><span class="nav-long">Projects and work</span><span class="nav-short" aria-hidden="true">Work</span></a>
     <a href="#story-title">Timeline</a>
     <a href="#pastimes-title">Pastimes</a>
+    <a href="#research-title">Dissertation</a>
   </nav>
 
   <main id="main">
@@ -302,6 +303,23 @@
           <ul><li>China</li><li>Brazil</li><li>Iceland</li></ul>
         </div>
       </figure>
+    </section>
+
+    <section class="research wrap" aria-labelledby="research-title">
+      <h2 id="research-title" class="section-title" data-reveal>Dissertation</h2>
+      <div class="pt-text research-text" data-reveal>
+        <h3 class="pt-title">Catching money-laundering rings with graph algorithms.</h3>
+        <p>My MSc dissertation at King&rsquo;s College London, supervised by Grigorios Loukides. Laundered money moves in a telltale pattern: in through a few accounts, straight out through others. I tested three graph algorithms that look for that pattern in networks of bank transfers, and measured how much money had to move before each one caught the ring.</p>
+      </div>
+      <div class="numbers" data-reveal>
+        <h3 class="vh">The dissertation in three numbers</h3>
+        <dl class="figures">
+          <div><dt>moved before the best method (FlowScope) caught the ring</dt><dd>&pound;50k</dd></div>
+          <div><dt>moved before the standard method did</dt><dd>&pound;250k</dd></div>
+          <div><dt>sooner</dt><dd>5&times;</dd></div>
+        </dl>
+        <p class="tested">On a synthetic benchmark: a 32-account ring hidden among 5,000 accounts and about 40,000 transfers, averaged over three runs.</p>
+      </div>
     </section>
   </main>
 
