@@ -584,8 +584,8 @@ html.js:not(.nav-on) .sections { opacity: 0; transform: translateY(-100%); visib
   .sections a { padding: 0.3rem 0.6rem; font-size: 0.9rem; }
 }
 
-/* Dissertation, after Pastimes */
-.research { padding-block: 0 clamp(4rem, 9vw, 6.5rem); }
+/* Dissertation, between Timeline and Pastimes */
+.research { padding-block: clamp(1rem, 3vw, 2rem) clamp(1rem, 3vw, 2rem); }
 .research > .section-title { margin-bottom: clamp(1.5rem, 4vw, 3rem); }
 .research-text > p { max-width: 60ch; }
 #research-title { scroll-margin-top: 4.5rem; }
