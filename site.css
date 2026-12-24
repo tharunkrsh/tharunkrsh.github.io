@@ -547,10 +547,10 @@ html.js [data-reveal].is-in { opacity: 1; transform: none; }
   html.js .demo { border-radius: 20px; }
 }
 
-/* four pills in the header on small phones */
+/* three pills in the header on small phones */
 @media (max-width: 26rem) {
-  .elsewhere { gap: 0.3rem; }
-  .pill { padding: 0 0.5rem; font-size: 0.82rem; min-height: 2.1rem; }
+  .elsewhere { gap: 0.35rem; }
+  .pill { padding: 0 0.7rem; font-size: 0.85rem; min-height: 2.1rem; }
 }
 
 /* Section nav. With script: a bar along the top, or a sidebar on wide screens, shown once the
